@@ -9,7 +9,7 @@
     <div class="mb-3 me-lg-5 mb-lg-0">
         <img class="me-1" src="<?= base_url('assets/img/logo-16x16.png') ?>" alt="Easy!Appointments Logo">
 
-        <a href="https://easyappointments.org">Easy!Appointments</a>
+        <a href="https://thewolfholding.it">Easy!Appointments</a>
 
         <span>v<?= config('version') ?></span>
     </div>

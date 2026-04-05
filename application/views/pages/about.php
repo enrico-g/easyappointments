@@ -43,7 +43,7 @@
 
         <div class="row mb-5">
             <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://easyappointments.org" target="_blank">
+                <a class="btn btn-outline-secondary d-block" href="https://thewolfholding.it" target="_blank">
                     <i class="fas fa-external-link-alt me-2"></i>
                     <?= lang('official_website') ?>
                 </a>
@@ -80,7 +80,7 @@
             </div>
 
             <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://easyappointments.org/get-a-free-quote"
+                <a class="btn btn-outline-secondary d-block" href="https://thewolfholding.it/get-a-free-quote"
                    target="_blank">
                     <i class="fas fa-external-link-alt me-2"></i>
                     Customize E!A

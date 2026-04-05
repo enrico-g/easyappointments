@@ -74,7 +74,7 @@
     <p>
         <small>
             Powered by
-            <a href="https://easyappointments.org">Easy!Appointments</a>
+            <a href="https://thewolfholding.it">Easy!Appointments</a>
         </small>
     </p>
 </div>

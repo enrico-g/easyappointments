@@ -176,7 +176,7 @@
     <div id="footer" style="padding: 10px; text-align: center; margin-top: 10px;
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
-        <a href="https://easyappointments.org" style="text-decoration: none;">
+        <a href="https://thewolfholding.it" style="text-decoration: none;">
             Easy!Appointments
         </a>
         |

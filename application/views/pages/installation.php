@@ -17,7 +17,7 @@
 
 <header>
     <div class="container">
-        <h1 class="page-title">Easy!Appointments Installation</h1>
+        <h1 class="page-title">TWH Installation</h1>
     </div>
 </header>
 
@@ -32,10 +32,7 @@
 
             If you face any problems during the usage of Easy!Appointments you can always check the
             <a href="https://easyappointments.org/docs.html">Documentation</a> and
-            <a href="https://groups.google.com/group/easy-appointments">Support Group</a> for getting help. You may also
-            submit new issues on
-            <a href="https://github.com/alextselegidis/easyappointments/issues">GitHub Issues</a>
-            in order to help our development process.
+            <a href="https://groups.google.com/group/easy-appointments">Support Group</a> for getting help.
         </p>
     </div>
 
@@ -192,7 +189,7 @@
 </div>
 
 <footer>
-    Powered by <a href="https://easyappointments.org">Easy!Appointments</a>
+    Powered by <a href="https://thewolfholding.it">TWH</a>
 </footer>
 
 <?php component('js_vars_script'); ?>
